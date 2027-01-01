@@ -60,3 +60,11 @@ displayer.loop()
 ```
 
 You can try these out, and make your own examples, in the using.py file (or even make a new file :_).
+
+## EAPersonal
+
+Baseline recorded 1 January 2027 at `f11d8229ce19d133578ffb8a66f8a83e62009fa1`.
+
+I maintain this repository separately from Tadpole Inc. I reserve my independently developed personal work in this version as personal IP, outside Tadpole IP. Never incorporate Tadpole IP into this repository or use it to guide development, builds, automation or content.
+
+Existing third-party rights, licenses and institutional obligations remain unchanged.
